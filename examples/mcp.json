@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cutshort-jobs-search": {
+      "url": "https://mcp.apify.com?tools=anshumanatrey/cutshort-jobs-search",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
