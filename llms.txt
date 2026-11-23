@@ -35,6 +35,7 @@ Source: https://github.com/AnshumanAtrey/cutshort-jobs-search
 - Remote or office (workType): remote, hybrid (remote friendly) or onsite.
 - Posted in the last (postedWithin): 24 hours, 3 days, 7 days, 30 days (the default), any time, or your own period.
 - Number of jobs (maxJobs): 100 by default, 0 for every match.
+- Only new jobs (onlyNewJobs): on, a run again returns only jobs no earlier run of it delivered, so a schedule never pays for a job twice.
 - Full details (includeDetails): adds the description as text and HTML, and the city and country.
 - Skills or roles (skills): jobs that ask for one of these skills or name it in their title.
 - Experience (experienceYears): 3, a range such as 2-5, 5+ (five or more) or fresher; keeps jobs whose experience range overlaps yours.

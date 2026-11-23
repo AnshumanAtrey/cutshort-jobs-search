@@ -90,6 +90,7 @@ Nothing is required. Type a job title and press Start, or press Start with the f
 | Remote or office (`workType`) | remote (Cutshort's remote only), hybrid (remote friendly: remote or the office it names) or onsite |
 | Posted in the last (`postedWithin`) | 24 hours, 3 days, 7 days, 30 days (the default), any time, or your own period such as 48 hours |
 | Number of jobs (`maxJobs`) | How many, newest first: 100 by default, 0 for every match |
+| Only new jobs (`onlyNewJobs`) | On: a run again returns only jobs no earlier run of it delivered, so a schedule never gets or pays for a job twice. Off by default |
 | Full details (`includeDetails`) | Adds the description as text and HTML, and the city and country |
 | Skills or roles (`skills`) | Jobs that ask for one of these skills, or name it in their title: react finds React.js |
 | Experience (`experienceYears`) | Your years of experience: 3, a range such as 2-5, 5+ or fresher. Jobs whose experience range overlaps yours |
