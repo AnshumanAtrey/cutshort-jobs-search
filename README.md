@@ -3,6 +3,7 @@
 [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/cutshort-jobs-search) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Cutshort%20Jobs&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fcutshort-jobs-search) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
 This repo is the public home of the [Cutshort Jobs Scraper & API - India Startup & Tech Jobs, Salary](https://apify.com/anshumanatrey/cutshort-jobs-search) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/cutshort-jobs-search` (asks for your Apify API token).
 
 Cutshort jobs scraper and API: search every live job on Cutshort (cutshort.io), India's hiring site for tech and startup jobs, by job title, skill, city, remote, years of experience and salary in lakhs, and get each job's title, company, city, remote or office, pay in INR (LPA), experience range, skills, funding stage, company type and size, posting date and link, newest first. Turn on full details for the job description.
 

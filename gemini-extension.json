@@ -1,0 +1,21 @@
+{
+  "name": "cutshort-jobs-search",
+  "version": "1.0.0",
+  "description": "Search every Cutshort job in India by title, skill, city and years of experience. Get pay in lakhs, skills, funding stage and links, newest first.",
+  "mcpServers": {
+    "cutshort-jobs-search": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/cutshort-jobs-search",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
