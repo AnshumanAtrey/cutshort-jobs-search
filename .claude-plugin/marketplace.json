@@ -1,0 +1,14 @@
+{
+  "name": "cutshort-jobs-search",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "cutshort-jobs-search",
+      "source": "./",
+      "description": "Search every Cutshort job in India by title, skill, city and years of experience. Get pay in lakhs, skills, funding stage and links, newest first."
+    }
+  ]
+}

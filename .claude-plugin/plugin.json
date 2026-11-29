@@ -1,0 +1,13 @@
+{
+  "name": "cutshort-jobs-search",
+  "displayName": "Cutshort Jobs Scraper & API - India Startup & Tech Jobs, Salary",
+  "description": "Search every Cutshort job in India by title, skill, city and years of experience. Get pay in lakhs, skills, funding stage and links, newest first.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/cutshort-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/cutshort-jobs-search",
+  "license": "MIT"
+}

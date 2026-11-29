@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cutshort-jobs-search": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=anshumanatrey/cutshort-jobs-search"
+    }
+  }
+}

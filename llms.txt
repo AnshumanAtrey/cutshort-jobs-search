@@ -6,15 +6,31 @@
 
 Cutshort Jobs Search is an Apify actor that searches every live job on Cutshort (cutshort.io), India's hiring site for tech and startup jobs, and returns one row per job, newest first: title, company, city, remote or office, job type, pay as shown and as numbers in INR (LPA), experience range in years, skills, funding stage, company type and size, posting dates and link. Cutshort listed 44,962 open jobs on 2026-11-08, about 1,100 of them first posted in the last 30 days and about 8,500 in the last 12 months. It reads Cutshort's public job index and job pages live at run time, with no login and no Cutshort API key. 89% of the 2,000 newest jobs show their pay, and every row carries the skills and the experience asked for.
 
-Store: https://apify.com/anshumanatrey/cutshort-jobs-search
+Store: https://apify.com/anshumanatrey/cutshort-jobs-search?fpr=free-access
 Source: https://github.com/AnshumanAtrey/cutshort-jobs-search
 
 ## Use it from an AI assistant
 
-- Claude (claude.ai and the desktop app): https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Cutshort%20Jobs&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fcutshort-jobs-search (click Continue, sign in to Apify, Allow).
-- Claude Code: claude mcp add --transport http cutshort-jobs-search "https://mcp.apify.com?tools=anshumanatrey/cutshort-jobs-search", then /mcp to sign in to Apify.
+1. A free Apify account ($5 of free usage every month, no card): https://apify.com/anshumanatrey/cutshort-jobs-search?fpr=free-access (referral link)
+2. Connect it, signed in with that same account:
+- Claude (claude.ai and the desktop app): https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Cutshort%20Jobs&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fcutshort-jobs-search (or Customize > Connectors > Add > Add custom connector > paste the MCP URL).
+- Cursor: https://cursor.com/en/install-mcp?name=cutshort-jobs-search&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9jdXRzaG9ydC1qb2JzLXNlYXJjaCJ9
+- LM Studio: https://lmstudio.ai/install-mcp?name=cutshort-jobs-search&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9jdXRzaG9ydC1qb2JzLXNlYXJjaCJ9
+- Kiro: https://kiro.dev/launch/mcp/add?name=cutshort-jobs-search&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fcutshort-jobs-search%22%7D
+- Claude Code: /plugin install cutshort-jobs-search --marketplace AnshumanAtrey/cutshort-jobs-search (the tool plus a skill with the plan), or claude mcp add --transport http cutshort-jobs-search "https://mcp.apify.com?tools=anshumanatrey/cutshort-jobs-search"; then /mcp to sign in.
 - Codex: codex mcp add cutshort-jobs-search --url "https://mcp.apify.com?tools=anshumanatrey/cutshort-jobs-search", then codex mcp login cutshort-jobs-search.
+- VS Code: code --add-mcp '{"name":"cutshort-jobs-search","type":"http","url":"https://mcp.apify.com?tools=anshumanatrey/cutshort-jobs-search"}'
+- Gemini CLI: gemini extensions install https://github.com/AnshumanAtrey/cutshort-jobs-search
+- ChatGPT: Plugins > Add > Add custom MCP server > paste the MCP URL, OAuth > tick "I understand" > Create as a plugin > sign in to Apify (a work account may need its admin to allow custom servers).
+- Perplexity: Computer > Plugins > Add custom > Import plugin from GitHub > paste https://github.com/AnshumanAtrey/cutshort-jobs-search > sign in to Apify.
 - Any other MCP client: https://mcp.apify.com?tools=anshumanatrey/cutshort-jobs-search, signed in with Apify or Authorization: Bearer <APIFY_TOKEN>.
+- Apify AI or Apify's MCP server: ask for anshumanatrey/cutshort-jobs-search by its ID.
+3. A prompt that works (attach your resume):
+
+   Find me jobs on Cutshort with Cutshort Jobs (anshumanatrey/cutshort-jobs-search).
+   1. Read my resume closely. Write out the job titles I fit, 5 to 10 search terms (titles and their synonyms), the cities or countries I want, remote or onsite, and full-time, part-time or contract. Ask about anything unclear, then wait for my OK.
+   2. After my OK, run ONE search with all the terms together, posted in the last 30 days, up to 100 jobs. No test runs, no repeats.
+   3. Fetch every job the run returns, not just the first page, and show them all: I pay for each one. Rank them by fit with my resume, best first: title, company, location, remote or onsite, salary if listed, date posted, apply link, and one line on why it fits.
 
 ## Key features
 
@@ -143,7 +159,7 @@ About 20 to 45 seconds for 100 jobs on Apify at the default 512 MB (2026-11-08):
 
 ## Documentation
 
-- Apify Store: https://apify.com/anshumanatrey/cutshort-jobs-search
+- Apify Store: https://apify.com/anshumanatrey/cutshort-jobs-search?fpr=free-access
 - GitHub repo: https://github.com/AnshumanAtrey/cutshort-jobs-search
 - Issues / feedback: GitHub Issues on the above repo
 
