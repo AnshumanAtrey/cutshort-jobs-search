@@ -1,6 +1,6 @@
 ---
 name: cutshort-jobs-search
-description: Use when the user wants to find jobs on Cutshort. Runs the Cutshort Jobs Scraper & API - India Startup & Tech Jobs, Salary Apify actor through its MCP server: confirm the inputs, make one run, then fetch and show every row.
+description: "Use when the user wants to find jobs on Cutshort. Runs the Cutshort Jobs Scraper & API - India Startup & Tech Jobs, Salary Apify actor through its MCP server: confirm the inputs, make one run, then fetch and show every row."
 ---
 
 # Cutshort Jobs Scraper & API - India Startup & Tech Jobs, Salary
